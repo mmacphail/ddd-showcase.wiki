@@ -1,3 +1,8 @@
+Explain why the system exists and how is it used.
+Explain the system main responsabilities.
+
+
+
 Example system context diagram
 
 ```mermaid
